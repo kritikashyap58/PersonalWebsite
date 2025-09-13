@@ -1,0 +1,457 @@
+/* Global Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f8f4f0;
+}
+
+/* Header Section */
+#header {
+  background-color: #f8f4f0; 
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.header-content img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.text-content {
+  text-align: left;
+}
+.text-content h1 {
+  font-size: 48px;
+  color: #333;
+}
+
+.text-content .tagline {
+  font-size: 24px;
+  font-style: italic;
+  color: #555;
+}
+
+.bg-card {
+  background-color: #e6d3b8 ; /* Light background for all sections */
+  padding: 40px; /* Adds space inside each section */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  margin-bottom: 40px; /* Space below the background card */
+  border: 2px dashed #543d3d;
+}
+
+.bg-card h3, .bg-card h2 {
+  font-size: 28px;
+  color: #6d4f4f;
+  margin-bottom: 20px;
+}
+/* About Section */
+#about {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about-heading h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #6d4f4f;
+  margin-bottom: 20px;
+  text-decoration: underline;
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+/* Left Section: "Who I Am" and Text */
+.about-text {
+  flex: 1;
+  text-align: left;
+}
+
+.about-text h3 {
+  font-size: 30px;
+  color: #6d4f4f;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  font-size: 22px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Right Section: Stats and Skills */
+.right-section {
+  flex: 1;
+  text-align: left;
+}
+
+.skills-box {
+    background-color: #e2cca8;  
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    margin-bottom: 40px;
+    width: 100%;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative; 
+    border: 4px dashed #6d4f4f;  
+}
+
+.skills-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-box ul li {
+    font-size: 20px;
+    color: #251a1a;
+    margin: 12px 0;
+}
+
+/* Skills and Projects Section */
+#skills-projects {
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+}
+
+/* Skills Section */
+.skills {
+  width: 48%;
+}
+
+.skills h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #6d4f4f;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.skills-card-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns for skill cards */
+  gap: 30px;
+}
+
+.skills-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  border: 2px solid #ddd; /* Border similar to the example image */
+}
+
+.skills-card h3 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6d4f4f;
+  margin-bottom: 10px;
+}
+
+.skills-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-card li {
+  font-size: 18px;
+  color: #6d4f4f;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+.skills-card .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.skills-card .brown {
+  background-color: #6d4f4f;
+}
+
+.skills-card .beige {
+  background-color: #d3ad7f;
+}
+
+.skills-card .light-beige {
+  background-color: #f1e0c5;
+}
+
+/* Projects Section */
+.projects {
+  width: 48%;
+}
+
+.projects h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #6d4f4f;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.projects-card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two columns for the project cards */
+  gap: 20px;
+  padding: 20px;
+}
+
+.project-card {
+  background-color: #f1e0c5; /* Beige background for each project */
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px); /* Lift the card on hover */
+  box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.15);  /* Increase shadow on hover */
+}
+
+.project-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.project-card h3 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 15px;
+}
+
+.project-card p {
+  font-size: 16px;
+  color: #555;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #skills-projects {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skills, .projects {
+    width: 100%; /* Full width on smaller screens */
+  }
+
+  .projects-card {
+    grid-template-columns: 1fr; /* Stack projects vertically on smaller screens */
+  }
+
+  .skills-card-container {
+    grid-template-columns: 1fr; /* Stack skills cards vertically on smaller screens */
+  }
+
+  .skills-card {
+    width: 100%; /* Full width for each skills card on small screens */
+  }
+}
+
+/* Contact Section */
+#contact {
+  padding: 80px 20px;
+  background-color: #f8f4f0; /* Light background for the section */
+}
+
+.contact-heading h2 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #6d4f4f;
+  margin-bottom: 10px;
+  text-align: left;
+}
+.contact-heading p {
+  font-size: 22px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-style: oblique;
+}
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.contact-info {
+  width: 40%;
+}
+
+.contact-item {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-item i {
+  font-size: 30px;
+  color: #6d4f4f;
+  margin-right: 15px;
+}
+
+.contact-item p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 22px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-style: oblique;
+}
+
+.message-form {
+  width: 55%;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.message-form h3 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6d4f4f;
+  margin-bottom: 20px;
+}
+
+.message-form input, .message-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  color: #555;
+}
+
+.message-form input::placeholder, .message-form textarea::placeholder {
+  color: #aaa; /* Lighter placeholder text */
+}
+
+.message-form button {
+  padding: 15px 25px;
+  background-color: #6d4f4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.message-form button:hover {
+  background-color: #8e6b58;
+}
+
+.social-links {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.social-links a {
+  margin: 0 15px;
+  font-size: 18px;
+  color: #6d4f4f;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #8e6b58; /* Change color on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info {
+    width: 100%;
+    text-align: center;
+  }
+
+  .message-form {
+    width: 100%;
+  }
+}
+/* Footer Section */
+footer {
+  background-color: #6d4f4f;
+  color: white;
+  padding: 40px 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.footer-left p {
+  font-size: 18px;
+}
+
+.footer-right nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.footer-right nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.footer-right nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
